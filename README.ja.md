@@ -19,4 +19,4 @@ Zavira GUI は、組み込みシステム向けの LVGL ベースのデスクト
 
 Zephyr 4.5.0 で実行したベンチマークでは、10.018 秒間に LVGL の再描画が 300 回完了しました。測定値は **29.95 回/秒**です。この数値は、テスト時の GUI スケジューリングとディスプレイ構成で 24 個の三角形を描画したときの再描画頻度です。HDMI のリフレッシュレートとは別の指標です。
 
-Zephyr ホスト、COM3 経由のマウス・キーボード入力、UART コマンド、TFTP 配信用ツールは [Pi 4B 統合ブランチ](https://github.com/hypersolver/Zephry-for-Raspberry-Pi/tree/rpiduino/zavira-gui/docs/rpiduino/zavira-pi4)にあります。実機で検証済みの[ベンチマーク起動パッケージ](https://github.com/hypersolver/Zephry-for-Raspberry-Pi/releases/tag/rpiduino-v4.5.0-pi4-zavira-benchmark)には 3 つの ZAPP が含まれています。
+Zephyr ホスト、UART 経由のマウス・キーボード入力、UART コマンド、TFTP 配信用ツールは [Pi 4B 統合ブランチ](https://github.com/hypersolver/Zephry-for-Raspberry-Pi/tree/rpiduino/zavira-gui/docs/rpiduino/zavira-pi4)にあります。実機で検証済みの[ベンチマーク起動パッケージ](https://github.com/hypersolver/Zephry-for-Raspberry-Pi/releases/tag/rpiduino-v4.5.0-pi4-zavira-benchmark)には 3 つの ZAPP が含まれています。

@@ -19,4 +19,4 @@ The modules call a host-provided interface for drawing and navigation. The host 
 
 On Zephyr 4.5.0, the benchmark counted 300 completed LVGL redraws in 10.018 seconds, or **29.95 redraws/s**. This measures the 24-triangle workload with the tested GUI scheduling and display backend. HDMI refresh rate is a separate measurement.
 
-The [Pi 4B integration](https://github.com/hypersolver/Zephry-for-Raspberry-Pi/tree/rpiduino/zavira-gui/docs/rpiduino/zavira-pi4) contains the Zephyr host, COM3 mouse/keyboard bridge, UART controls, and TFTP publishing tools. The [verified benchmark boot package](https://github.com/hypersolver/Zephry-for-Raspberry-Pi/releases/tag/rpiduino-v4.5.0-pi4-zavira-benchmark) includes all three ZAPP modules.
+The [Pi 4B integration](https://github.com/hypersolver/Zephry-for-Raspberry-Pi/tree/rpiduino/zavira-gui/docs/rpiduino/zavira-pi4) contains the Zephyr host, UART mouse and keyboard bridge, UART controls, and TFTP publishing tools. The [verified benchmark boot package](https://github.com/hypersolver/Zephry-for-Raspberry-Pi/releases/tag/rpiduino-v4.5.0-pi4-zavira-benchmark) includes all three ZAPP modules.

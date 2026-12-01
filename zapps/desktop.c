@@ -109,7 +109,7 @@ void zapp_render(const struct zapp_ui *api, enum zapp_page page)
 
 	ui->panel(0, 432, 640, 48, 0x211d46);
 	ui->panel(0, 432, 640, 2, 0x6651cf);
-	ui->label(23, 448, "COM3  /  115200", 0x69c9ff, 0);
+	ui->label(23, 448, "UART  /  115200", 0x69c9ff, 0);
 	uptime_label = ui->label(446, 448, uptime_text, 0xf1eaff, 0);
 	last_second = UINT32_MAX;
 }

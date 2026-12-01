@@ -23,7 +23,7 @@ void zapp_render(const struct zapp_ui *api, enum zapp_page page)
 	ui->panel(414, 145, 160, 64, 0x846ad9);
 	progress = ui->bar(46, 244, 528, 16, 0x3ed9e9);
 	ui->button(46, 346, 164, 46, "Back to desktop", 0x225375, ZAPP_DESKTOP);
-	ui->label(46, 448, "COM3  /  DESKTOP", 0x98c6dc, 0);
+	ui->label(46, 448, "UART  /  DESKTOP", 0x98c6dc, 0);
 }
 
 void zapp_tick(uint32_t now)
