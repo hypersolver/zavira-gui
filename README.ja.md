@@ -1,6 +1,6 @@
 # Zavira GUI
 
-[English](README.md) · 日本語
+[繁體中文](README.zh-TW.md) · [English](README.md) · 日本語
 
 Zavira GUI は、組み込みシステム向けの LVGL ベースのデスクトップです。青紫の風車と風の帯が動く起動画面、Zavira Launcher、独立した LVGL アプリケーションを提供します。
 

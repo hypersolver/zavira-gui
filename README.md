@@ -1,6 +1,6 @@
 # Zavira GUI
 
-English · [日本語](README.ja.md)
+[繁體中文](README.zh-TW.md) · English · [日本語](README.ja.md)
 
 Zavira GUI is an LVGL-based desktop for embedded systems. It provides a purple-blue animated pinwheel splash with moving wind ribbons, the Zavira Launcher, and independent LVGL applications.
 
